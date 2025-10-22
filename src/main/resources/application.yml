@@ -3,7 +3,7 @@ server:
 
 spring:
   application:
-    name: Demo
+    name: solid-demo
   main:
     banner-mode: off
 

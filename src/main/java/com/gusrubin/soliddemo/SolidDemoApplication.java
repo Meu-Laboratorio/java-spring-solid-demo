@@ -1,12 +1,12 @@
-package com.gusrubin.demo;
+package com.gusrubin.soliddemo;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class DemoApplication {
+public class SolidDemoApplication {
 
   public static void main(String[] args) {
-    SpringApplication.run(DemoApplication.class, args);
+    SpringApplication.run(SolidDemoApplication.class, args);
   }
 }
